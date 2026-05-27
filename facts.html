@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pretty</title>
+  <style>
+    body {
+      font-family: "Georgia", serif;
+      background-color: #f8f9fa;
+      margin: 0;
+      padding: 20px;
+      line-height: 1.6;
+    }
+    header {
+      border-bottom: 1px solid #ccc;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 2em;
+      margin: 0;
+    }
+    .content {
+      max-width: 800px;
+      margin: auto;
+    }
+    .map-box {
+      display: none;
+      margin-top: 20px;
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: center;
+      background: #fff;
+    }
+    .map-box img {
+  max-width: 300px; 
+  height: auto;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px 15px;
+      font-size: 1em;
+      cursor: pointer;
+      border: none;
+      background-color: #3366cc;
+      color: white;
+      border-radius: 4px;
+    }
+    button:hover {
+      background-color: #254a99;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Pretty</h1>
+  </header>
+  <div class="content">
+    <p><strong>Definition:</strong> Pretty describes something that is attractive in a delicate or charming way.</p>
+<p>example: zielle {AKA angel's wife} is so pretty. - angel </p>
+    
+    <button onclick="showExample()">Show Example</button>
+    
+    <div class="map-box" id="mapBox">
+      <p>Example Photo:</p>
+      <img src="zizi.JPG">
+      <br>
+      <button onclick="hideExample()">Ya Facts</button>
+    </div>
+  </div>
+
+  <script>
+    function showExample() {
+      document.getElementById("mapBox").style.display = "block";
+    }
+    function hideExample() {
+      document.getElementById("mapBox").style.display = "none";
+    }
+  </script>
+</body>
+</html>
